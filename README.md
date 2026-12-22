@@ -16,4 +16,7 @@ Abra `index.html` mantendo `main.css` e a pasta `imagens/` na estrutura original
 
 Projeto educacional de fã, não oficial; os elementos do jogo pertencem aos respectivos titulares.
 
-Projeto de estudo. A execução ainda não foi validada nesta revisão.
+Projeto de estudo.
+
+## Revisão local — 22/12/2026
+Página e formulário renderizados sem overflow horizontal em 390 px; sem envio de dados reais.

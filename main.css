@@ -161,3 +161,23 @@ footer {
     color: #fff;
     padding: 16px 0;
 }
+
+/* Ajustes de layout em telas estreitas, sem ocultar o conteúdo. */
+.container { padding-inline: 16px; }
+.store-front { width: min(100%, 400px); }
+.contact-methods { gap: 24px; flex-wrap: wrap; }
+.contact-methods > div { min-width: 0; margin-right: 0; }
+form input, form textarea, form button { max-width: 100%; }
+.contact-methods > div:last-child img { max-width: min(100%, 300px); }
+@media (max-width: 760px) {
+    header .container, section .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 12px; }
+    header nav li { margin-left: 0; }
+    .contact-methods { flex-direction: column; }
+    .contact-methods > div { width: 100%; }
+    .brands-list { display: flex; flex-wrap: wrap; gap: 8px; }
+}
